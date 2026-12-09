@@ -113,7 +113,13 @@ AeroCast/
 This is an academic prototype, not an operational air-quality advisory. Performance varies by season and pollution level. Validation was used for model selection. The original inference function assumes hourly, timezone-naive IST input and does not explicitly reject empty histories or irregular timestamps. The full training pipeline was not rerun during repository preparation. Source data, fitted artifacts, notebook outputs and course work may have redistribution restrictions; confirm permission before making this repository public.
 
 ## Author and acknowledgments
+## Contributors
 
-Preet Patel — repository preparation and project portfolio. Original CS771 Mini-Project 1 work; retain appropriate course and collaborator attribution before publication. The original notebook includes its AI-tool-use disclosure.
+AeroCast was collaboratively developed by a team of four as an academic machine learning project.
 
-No public license has been selected. See [repository audit](docs/REPOSITORY_AUDIT.md).
+- Preet Patel
+- Naitik Patel
+- Jaimin Gajera
+- Parishri Shah
+
+
