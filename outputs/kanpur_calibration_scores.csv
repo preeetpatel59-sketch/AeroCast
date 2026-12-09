@@ -1,0 +1,9 @@
+,,bias,MAE,RMSE
+July (fit),none,-1.59,10.79,16.98
+July (fit),straight line,-0.0,10.46,15.45
+July (fit),offset,0.0,10.9,16.9
+July (fit),quantile mapping,0.3,11.31,17.17
+August (test),none,-1.71,11.74,18.13
+August (test),straight line,-0.7,13.12,18.83
+August (test),offset,-0.12,11.9,18.05
+August (test),quantile mapping,2.26,12.01,17.92

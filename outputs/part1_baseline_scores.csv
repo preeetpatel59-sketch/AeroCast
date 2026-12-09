@@ -1,0 +1,4 @@
+,RMSE,RMSE,RMSE,RMSE,MAE,MAE,MAE,MAE
+,overall,Sep,Oct,Nov,overall,Sep,Oct,Nov
+Persistence,32.75,23.33,20.22,47.81,17.47,8.91,11.97,31.7
+Ridge (29 features),29.58,20.34,19.36,43.06,18.16,10.35,13.46,30.81

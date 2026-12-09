@@ -1,0 +1,1 @@
+Place the five instructor-provided CSV inputs here if authorized. See docs/original_submission_notes.md for exact names. Raw inputs and the derived Kanpur hourly table are not distributed in this repository. The bundled Bihar station metadata and fitted arrays are needed for inference; confirm redistribution permission before public release.

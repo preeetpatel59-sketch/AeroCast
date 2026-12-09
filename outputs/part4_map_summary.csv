@@ -1,0 +1,4 @@
+method,mean_station_RMSE,mean_map_RMSE,mean_pattern_corr,days_map_RMSE_below_station,pooled_station_RMSE,pooled_grid_RMSE
+Persistence,28.568,15.369,0.58,1.0,32.745,19.005
+Ridge (Part 1),26.001,15.419,0.605,1.0,29.584,18.763
+Final model,24.552,13.806,0.621,1.0,28.22,17.162

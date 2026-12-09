@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+data/*
+!data/README.md
+outputs/submission/
+checker_runtime/
+kanpur_hourly_clean.csv
